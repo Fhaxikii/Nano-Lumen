@@ -113,7 +113,7 @@ lazy-loader==0.5
 lmdb==2.2.0
 loguru==0.7.3
 lxml==6.1.1
-lxml_html_clean==0.4.5
+lxml_html_clean==0.4.7
 markdown-it-py==4.2.0
 markdown2==2.5.5
 markdownify==1.2.2
